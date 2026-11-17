@@ -3328,7 +3328,7 @@
 					)
 				)
 			)
-			(text "I2C Modbus Server TCP/IP"
+			(text "INACKS I2C Modbus Server TCP/IP Module"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3425,7 +3425,7 @@
 			(pin input line
 				(at -12.7 -10.16 90)
 				(length 2.54)
-				(name "DEF"
+				(name "DFT"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3947,7 +3947,7 @@
 			(pin input line
 				(at -17.78 12.7 270)
 				(length 2.54)
-				(name "NRST"
+				(name "~{RST}"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4578,7 +4578,7 @@
 			)
 		)
 		(symbol "IS4413-M1_1_1"
-			(text "IS4313\n3-Wire\n4-20mA\nTransmitter"
+			(text "IS4413\n3-Wire\n4-20mA\nTransmitter"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4743,13 +4743,14 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at -13.97 10.16 0)
+			(at -12.7 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "IS4420-M1"
@@ -4763,7 +4764,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Unified_INACKS_Footprints:IS4420-M1"
 			(at 2.54 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4774,7 +4775,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://inacks.com/wp-content/uploads/IS4420-M1-Datasheet-I2C-4-20mA-Current-Loop-Receiver-ISDOC146.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4809,8 +4810,8 @@
 		)
 		(symbol "IS4420-M1_1_1"
 			(rectangle
-				(start -15.24 8.89)
-				(end 15.24 -8.89)
+				(start -12.7 10.16)
+				(end 12.7 -10.16)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -4820,16 +4821,26 @@
 				)
 			)
 			(text "IS4420-M1"
-				(at 0 2.54 0)
+				(at 0 4.445 0)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1.75 1.75)
 						(bold yes)
 						(italic yes)
 					)
 				)
 			)
-			(text "I2C 4-20mA"
+			(text "I2C/UART"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(thickness 0.1588)
+						(italic yes)
+					)
+				)
+			)
+			(text "4-20mA"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4859,10 +4870,10 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -17.78 1.27 0)
+			(pin input line
+				(at -15.24 0 0)
 				(length 2.54)
-				(name "IN"
+				(name "CIN"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4877,10 +4888,10 @@
 					)
 				)
 			)
-			(pin power_out line
-				(at -17.78 -1.27 0)
+			(pin input line
+				(at 15.24 -7.62 180)
 				(length 2.54)
-				(name "OUT/GND"
+				(name "SPD"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4895,10 +4906,10 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 0 11.43 270)
+			(pin input line
+				(at 15.24 -5.08 180)
 				(length 2.54)
-				(name "3V3"
+				(name "ADR"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4913,10 +4924,10 @@
 					)
 				)
 			)
-			(pin input line
-				(at 17.78 -1.27 180)
+			(pin bidirectional line
+				(at 15.24 1.27 180)
 				(length 2.54)
-				(name "ADR1"
+				(name "SCL"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4931,10 +4942,10 @@
 					)
 				)
 			)
-			(pin input line
-				(at 17.78 -3.81 180)
+			(pin bidirectional line
+				(at 15.24 -1.27 180)
 				(length 2.54)
-				(name "ADR2"
+				(name "SDA"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4949,10 +4960,10 @@
 					)
 				)
 			)
-			(pin input line
-				(at 17.78 -6.35 180)
+			(pin power_in line
+				(at 0 -12.7 90)
 				(length 2.54)
-				(name "SPD"
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4967,10 +4978,10 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at 17.78 6.35 180)
+			(pin power_in line
+				(at 0 12.7 270)
 				(length 2.54)
-				(name "SCL"
+				(name "3V3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4986,9 +4997,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 3.81 180)
+				(at 15.24 7.62 180)
 				(length 2.54)
-				(name "SDA"
+				(name "TX"
 					(effects
 						(font
 							(size 1.27 1.27)
