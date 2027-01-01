@@ -2167,7 +2167,7 @@
 			)
 		)
 		(symbol "IS4320_0_0"
-			(pin unspecified line
+			(pin bidirectional line
 				(at 0 0 0)
 				(length 2.54)
 				(name "SDA"
@@ -2185,7 +2185,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 0 -2.54 0)
 				(length 2.54)
 				(name "VDD"
@@ -2203,7 +2203,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 0 -5.08 0)
 				(length 2.54)
 				(name "VSS"
@@ -2221,7 +2221,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 0 -7.62 0)
 				(length 2.54)
 				(name "TX"
@@ -2239,7 +2239,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 21.59 -7.62 180)
 				(length 2.54)
 				(name "RX"
@@ -2257,7 +2257,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 21.59 -5.08 180)
 				(length 2.54)
 				(name "DIR"
@@ -2275,7 +2275,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 21.59 -2.54 180)
 				(length 2.54)
 				(name "I2CSPD"
@@ -2293,7 +2293,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 21.59 0 180)
 				(length 2.54)
 				(name "SCL"

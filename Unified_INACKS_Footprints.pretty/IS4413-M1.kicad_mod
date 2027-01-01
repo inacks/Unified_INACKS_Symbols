@@ -306,7 +306,7 @@
 		(uuid "dfea241f-d0c8-4f5d-8442-e163e32e8b01")
 	)
 	(embedded_fonts no)
-	(model "${LIB_UNIFIED}/Unified_INACKS_Symbols/Unified_INACKS_Footprints.pretty/IS4413-M1.step"
+	(model "${LIB_UNIFIED}/Unified_INACKS_Symbols/3D Models/IS4413-M1.step"
 		(offset
 			(xyz 6.4 -5.7 0)
 		)
